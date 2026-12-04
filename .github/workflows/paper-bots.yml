@@ -1,0 +1,43 @@
+# Model 5 paper bot (fake money) plus an hourly snapshot of the old bots on
+# the Hugging Face Space. Results are committed to the `paper-bots` branch;
+# its README.md is the live comparison table. No secrets are used: prices come
+# from Binance's public spot API and the Space's public JSON.
+name: paper-bots
+
+on:
+  schedule:
+    - cron: "7 * * * *"   # hourly; model 5 only trades on the 00:00 UTC daily close
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-bots
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: paper-bots
+          path: paper
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "pandas>=2.1" "numpy>=1.24"
+      - name: Run model 5 and snapshot the old bots
+        working-directory: backend
+        run: python -m model5.run --out ../paper
+      - name: Save results
+        working-directory: paper
+        run: |
+          git config user.name "paper-bots"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -q -m "paper bots $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git push -q origin HEAD:paper-bots && break; git pull -q --rebase origin paper-bots; done
