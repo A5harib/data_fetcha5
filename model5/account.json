@@ -1,0 +1,11 @@
+{
+ "start": "2026-12-05",
+ "value": 100.0,
+ "value_at_close": 100.0,
+ "fees": 0.0,
+ "trades": 0,
+ "holdings": {},
+ "equity": {},
+ "last_close": null,
+ "hold_all": 100.0
+}
