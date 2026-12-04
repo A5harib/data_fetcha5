@@ -66,7 +66,21 @@ def build(symbol: str, start: str = "2022-01") -> pd.DataFrame:
         jobs.append(("daily", d.isoformat()))
         d += timedelta(days=1)
     with ThreadPoolExecutor(8) as ex:
-        parts = [p for p in ex.map(lambda j: _file(sym, *j), jobs) if p is not None]
+        got = list(ex.map(lambda j: _file(sym, *j), jobs))
+        # Binance publishes last month's monthly file a few days into the new
+        # month. Until then that month would be silently missing and gap-filled
+        # with a flat price, so read its daily files instead.
+        late = []
+        for (period, label), part in zip(jobs, got):
+            if period == "monthly" and part is None:
+                d = datetime.strptime(label + "-01", "%Y-%m-%d").date()
+                while d.strftime("%Y-%m") == label:
+                    late.append(("daily", d.isoformat()))
+                    d += timedelta(days=1)
+        if late:
+            log.info(f"{sym}: no monthly file for {sorted({l[:7] for _, l in late})}, using {len(late)} daily files")
+            got += list(ex.map(lambda j: _file(sym, *j), late))
+    parts = [p for p in got if p is not None]
     df = spot_frame(pd.concat(parts, ignore_index=True))
     out = DATA_DIR / f"{symbol}_spot_1m_hist.pkl"
     df.to_pickle(out)

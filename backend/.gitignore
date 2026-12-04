@@ -13,3 +13,4 @@ data/model3_daily.pkl
 data/model3/
 data/model4/
 data/model4_check.json
+data/daily_ohlcv.pkl
