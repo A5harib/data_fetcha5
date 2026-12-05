@@ -1,9 +1,13 @@
 ---
 name: next-steps
-description: Open items for the forecaster and paper bots, in priority order (updated 2026-10-16)
+description: Open items for the forecaster and paper bots, in priority order (updated 2026-12-05)
 metadata:
   type: project
 ---
+
+0. **(2026-12-05) Watch model 5 vs the rest** on the `paper-bots` branch README. See [[model5]] and [[review-2026-12]].
+   - With an HF write token (user must sign in to HF in surf, a5harib profile), consider: moving model 5 onto the Space too, stopping model 1 (it loses ~1%/day to fees), and retraining gold model 1 without premium features.
+   - The 6-hourly checker below is superseded by the hourly GitHub job, which also keeps the Space awake.
 
 1. **Unblock the 6-hourly checker.** The user adds `a5harib-a5stocks-backend.hf.space` to the routine environment's allowed domains. Then run routine `trig_01NmrwPyF8q8XWTUaTa5ugLq` and read its log to confirm it works. See [[paper-bots]].
 2. **Commit and push the uncommitted work** once the user approves. The list is in [[forecaster-status]]. The Space is ahead of GitHub until then.

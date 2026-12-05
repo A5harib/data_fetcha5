@@ -11,3 +11,5 @@
 - [Model 3](model3.md) — weekly trend rotation over 7 assets at /model3, 7 weekday sleeves, backtest and why
 - [Model 4](model4.md) — Kronos forecast bots on 7 coins at /model4, live 2026-11-02, torch pin gotcha
 - [Getting credentials](credentials-lookup.md) — missing token: search Doppler first, then surf (a5harib profile), only then ask; which HF tokens exist and what they can't do
+- [Model 5](model5.md) — slow trend-following paper bot on GitHub Actions (paper-bots branch), rule, walk-forward + 2026 holdout result
+- [Dec 2026 review](review-2026-12.md) — replayed results of models 1-4 Oct 19-Dec 4, bugs found, how to rerun (Kronos via Colab)
