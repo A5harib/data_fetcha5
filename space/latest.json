@@ -1,60 +1,60 @@
 {
  "model1": {
   "BTCUSDT": {
-   "cash": 95.45,
-   "cash_no_fees": 96.02,
-   "trades": 5,
+   "cash": 88.55,
+   "cash_no_fees": 89.51,
+   "trades": 9,
    "right": 0,
-   "open": true,
-   "last_bar": "2026-12-04T22:14:00+00:00"
+   "open": false,
+   "last_bar": "2026-12-05T04:14:00+00:00"
   },
   "XAUUSDT": {
-   "cash": 99.3,
-   "cash_no_fees": 99.66,
-   "trades": 3,
-   "right": 1,
-   "open": true,
-   "last_bar": "2026-12-04T22:14:00+00:00"
+   "cash": 100.2,
+   "cash_no_fees": 100.81,
+   "trades": 5,
+   "right": 3,
+   "open": false,
+   "last_bar": "2026-12-05T04:14:00+00:00"
   },
   "ETHUSDT": {
-   "cash": 98.25,
-   "cash_no_fees": 98.72,
-   "trades": 4,
-   "right": 0,
-   "open": true,
-   "last_bar": "2026-12-04T22:14:00+00:00"
+   "cash": 92.62,
+   "cash_no_fees": 93.4,
+   "trades": 7,
+   "right": 2,
+   "open": false,
+   "last_bar": "2026-12-05T04:14:00+00:00"
   },
   "SOLUSDT": {
-   "cash": 99.1,
-   "cash_no_fees": 99.34,
-   "trades": 2,
+   "cash": 94.43,
+   "cash_no_fees": 94.77,
+   "trades": 3,
    "right": 1,
    "open": false,
-   "last_bar": "2026-12-04T22:14:00+00:00"
+   "last_bar": "2026-12-05T04:14:00+00:00"
   },
   "BNBUSDT": {
-   "cash": 95.6,
-   "cash_no_fees": 96.18,
-   "trades": 5,
-   "right": 0,
-   "open": true,
-   "last_bar": "2026-12-04T22:14:00+00:00"
+   "cash": 87.44,
+   "cash_no_fees": 88.5,
+   "trades": 10,
+   "right": 1,
+   "open": false,
+   "last_bar": "2026-12-05T04:14:00+00:00"
   },
   "XRPUSDT": {
-   "cash": 95.71,
-   "cash_no_fees": 96.28,
-   "trades": 5,
-   "right": 0,
+   "cash": 91.79,
+   "cash_no_fees": 92.56,
+   "trades": 7,
+   "right": 1,
    "open": false,
-   "last_bar": "2026-12-04T22:14:00+00:00"
+   "last_bar": "2026-12-05T04:14:00+00:00"
   },
   "DOGEUSDT": {
-   "cash": 100.81,
-   "cash_no_fees": 101.3,
-   "trades": 4,
-   "right": 3,
-   "open": true,
-   "last_bar": "2026-12-04T22:14:00+00:00"
+   "cash": 87.09,
+   "cash_no_fees": 88.14,
+   "trades": 10,
+   "right": 4,
+   "open": false,
+   "last_bar": "2026-12-05T04:14:00+00:00"
   }
  },
  "model2": {
@@ -67,28 +67,28 @@
    "trades": 0,
    "right": 0,
    "position": null,
-   "following": null,
+   "following": "top 1%",
    "levels": {
     "top 5%": {
-     "trades_30d": 4,
-     "right_30d": 0.5,
-     "per_100_30d": 93.54,
+     "trades_30d": 5,
+     "right_30d": 0.6,
+     "per_100_30d": 93.48,
      "in_trade": false,
      "live": {
-      "n": 1,
-      "right": 0,
-      "growth": 0.9862831441705936
+      "n": 2,
+      "right": 1,
+      "growth": 0.9856577328636436
      }
     },
     "top 1%": {
-     "trades_30d": 0,
-     "right_30d": null,
-     "per_100_30d": 100.0,
+     "trades_30d": 1,
+     "right_30d": 1.0,
+     "per_100_30d": 101.86,
      "in_trade": false,
      "live": {
-      "n": 0,
-      "right": 0,
-      "growth": 1.0
+      "n": 1,
+      "right": 1,
+      "growth": 1.018759193245776
      }
     },
     "top 0.5%": {
@@ -114,9 +114,9 @@
      }
     }
    },
-   "hours_learned": 41379,
-   "last_bar": "2026-12-04T22:14:00+00:00",
-   "score": 0.0111,
+   "hours_learned": 41385,
+   "last_bar": "2026-12-05T04:14:00+00:00",
+   "score": -0.0145,
    "recent_trades": []
   },
   "XAUUSDT": {
@@ -175,9 +175,9 @@
      }
     }
    },
-   "hours_learned": 31585,
-   "last_bar": "2026-12-04T22:14:00+00:00",
-   "score": -0.0393,
+   "hours_learned": 31591,
+   "last_bar": "2026-12-05T04:14:00+00:00",
+   "score": -0.0617,
    "recent_trades": [
     {
      "side": -1,
@@ -202,11 +202,11 @@
   "cash": 100.0,
   "holdings": {},
   "fees_paid": 0.0,
-  "hold_btc": 93.93,
-  "hold_all": 95.94,
+  "hold_btc": 87.01,
+  "hold_all": 89.35,
   "trades": 0,
   "recent_trades": [],
-  "last_day": "2026-12-03",
+  "last_day": "2026-12-04",
   "sleeves": [
    {
     "weekday": "Mon",
@@ -231,7 +231,7 @@
    {
     "weekday": "Fri",
     "value": 14.2857,
-    "last_rebalance": "2026-12-03"
+    "last_rebalance": "2026-12-04"
    },
    {
     "weekday": "Sat",
