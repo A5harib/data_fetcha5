@@ -114,9 +114,9 @@
      }
     }
    },
-   "hours_learned": 42243,
-   "last_bar": "2026-12-19T22:00:00+00:00",
-   "score": 0.0155,
+   "hours_learned": 42245,
+   "last_bar": "2026-12-20T00:15:00+00:00",
+   "score": 0.051,
    "recent_trades": [
     {
      "side": -1,
@@ -293,7 +293,7 @@
      "trades_30d": 32,
      "right_30d": 0.625,
      "per_100_30d": 94.65,
-     "in_trade": false,
+     "in_trade": true,
      "live": {
       "n": 47,
       "right": 29,
@@ -334,9 +334,9 @@
      }
     }
    },
-   "hours_learned": 32412,
-   "last_bar": "2026-12-19T22:00:00+00:00",
-   "score": 0.0526,
+   "hours_learned": 32413,
+   "last_bar": "2026-12-20T00:15:00+00:00",
+   "score": 0.0747,
    "recent_trades": [
     {
      "side": 1,
@@ -374,8 +374,8 @@
   "cash": 98.9638,
   "holdings": {},
   "fees_paid": 0.0276,
-  "hold_btc": 58.47,
-  "hold_all": 65.54,
+  "hold_btc": null,
+  "hold_all": 94.42,
   "trades": 4,
   "recent_trades": [
    {
@@ -407,7 +407,7 @@
     "price": 3758.02
    }
   ],
-  "last_day": "2026-12-18",
+  "last_day": "2026-12-19",
   "sleeves": [
    {
     "weekday": "Mon",
@@ -437,7 +437,7 @@
    {
     "weekday": "Sat",
     "value": 14.2857,
-    "last_rebalance": "2026-12-12"
+    "last_rebalance": "2026-12-19"
    },
    {
     "weekday": "Sun",
@@ -448,43 +448,25 @@
  },
  "model4": {
   "started": "2026-11-02T18:54:03.722173+00:00",
-  "last_bar": "2026-12-19T22:00:00+00:00",
+  "last_bar": "2026-12-20T00:00:00+00:00",
   "start_cash": 700.0,
-  "total": 426.6254,
-  "total_nofee": 487.1106,
-  "trades": 488,
-  "right": 249,
+  "total": 426.6296,
+  "total_nofee": 486.9866,
+  "trades": 490,
+  "right": 250,
   "coins": {
    "BTCUSDT": {
-    "balance": 52.4079,
-    "nofee": 61.2605,
-    "trades": 77,
-    "right": 39,
-    "open": {
-     "side": 1,
-     "entry": 46924.28,
-     "opened": "2026-12-19T20:00:00+00:00",
-     "close_at": "2026-12-20T00:00:00+00:00",
-     "forecast": 0.557,
-     "cash_in": 52.214453556990854,
-     "nofee_in": 60.91237743377956
-    },
-    "price": 47192.47,
+    "balance": 52.2725,
+    "nofee": 61.1023,
+    "trades": 78,
+    "right": 40,
+    "open": null,
+    "price": null,
     "last_forecast": {
-     "at": "2026-12-19T22:00:00+00:00",
-     "move_pct": 0.848
+     "at": "2026-12-20T00:00:00+00:00",
+     "move_pct": 0.252
     },
     "recent": [
-     {
-      "side": -1,
-      "entry": 46005.98,
-      "opened": "2026-12-17T15:00:00+00:00",
-      "forecast": -1.113,
-      "exit": 46193.52,
-      "closed": "2026-12-17T19:00:00+00:00",
-      "ret_pct": -0.408,
-      "balance": 52.4306
-     },
      {
       "side": -1,
       "entry": 46193.52,
@@ -574,6 +556,16 @@
       "closed": "2026-12-19T18:00:00+00:00",
       "ret_pct": 1.009,
       "balance": 52.2145
+     },
+     {
+      "side": 1,
+      "entry": 46924.28,
+      "opened": "2026-12-19T20:00:00+00:00",
+      "forecast": 0.557,
+      "exit": 47070.58,
+      "closed": "2026-12-20T00:00:00+00:00",
+      "ret_pct": 0.312,
+      "balance": 52.2725
      }
     ]
    },
@@ -582,11 +574,19 @@
     "nofee": 58.2507,
     "trades": 76,
     "right": 34,
-    "open": null,
-    "price": 1560.74,
+    "open": {
+     "side": 1,
+     "entry": 1562.46,
+     "opened": "2026-12-19T23:00:00+00:00",
+     "close_at": "2026-12-20T03:00:00+00:00",
+     "forecast": 1.017,
+     "cash_in": 50.032886694599824,
+     "nofee_in": 58.250727044158864
+    },
+    "price": null,
     "last_forecast": {
-     "at": "2026-12-19T22:00:00+00:00",
-     "move_pct": 0.39
+     "at": "2026-12-20T00:00:00+00:00",
+     "move_pct": 0.088
     },
     "recent": [
      {
@@ -692,7 +692,7 @@
     ]
    },
    "SOLUSDT": {
-    "balance": 55.0984,
+    "balance": 55.2088,
     "nofee": 65.5759,
     "trades": 86,
     "right": 41,
@@ -705,10 +705,10 @@
      "cash_in": 55.208758712183865,
      "nofee_in": 65.57586196553339
     },
-    "price": 60.39,
+    "price": null,
     "last_forecast": {
-     "at": "2026-12-19T22:00:00+00:00",
-     "move_pct": -0.605
+     "at": "2026-12-20T00:00:00+00:00",
+     "move_pct": -0.617
     },
     "recent": [
      {
@@ -819,10 +819,10 @@
     "trades": 73,
     "right": 38,
     "open": null,
-    "price": 454.6,
+    "price": null,
     "last_forecast": {
-     "at": "2026-12-19T22:00:00+00:00",
-     "move_pct": 0.036
+     "at": "2026-12-20T00:00:00+00:00",
+     "move_pct": -0.097
     },
     "recent": [
      {
@@ -928,35 +928,17 @@
     ]
    },
    "XRPUSDT": {
-    "balance": 57.4065,
-    "nofee": 67.2378,
-    "trades": 78,
+    "balance": 57.4357,
+    "nofee": 67.272,
+    "trades": 79,
     "right": 43,
-    "open": {
-     "side": -1,
-     "entry": 0.7905,
-     "opened": "2026-12-19T19:00:00+00:00",
-     "close_at": "2026-12-19T23:00:00+00:00",
-     "forecast": -0.546,
-     "cash_in": 57.806643948004776,
-     "nofee_in": 67.57119402276707
-    },
-    "price": 0.7944,
+    "open": null,
+    "price": null,
     "last_forecast": {
-     "at": "2026-12-19T22:00:00+00:00",
-     "move_pct": 0.385
+     "at": "2026-12-20T00:00:00+00:00",
+     "move_pct": -0.123
     },
     "recent": [
-     {
-      "side": -1,
-      "entry": 0.7487,
-      "opened": "2026-12-17T06:00:00+00:00",
-      "forecast": -1.219,
-      "exit": 0.7551,
-      "closed": "2026-12-17T10:00:00+00:00",
-      "ret_pct": -0.855,
-      "balance": 58.1857
-     },
      {
       "side": -1,
       "entry": 0.7641,
@@ -1046,6 +1028,16 @@
       "closed": "2026-12-19T16:00:00+00:00",
       "ret_pct": 0.175,
       "balance": 57.8066
+     },
+     {
+      "side": -1,
+      "entry": 0.7905,
+      "opened": "2026-12-19T19:00:00+00:00",
+      "forecast": -0.546,
+      "exit": 0.794,
+      "closed": "2026-12-19T23:00:00+00:00",
+      "ret_pct": -0.443,
+      "balance": 57.4357
      }
     ]
    },
@@ -1055,10 +1047,10 @@
     "trades": 80,
     "right": 41,
     "open": null,
-    "price": 0.05005,
+    "price": null,
     "last_forecast": {
-     "at": "2026-12-19T22:00:00+00:00",
-     "move_pct": -0.264
+     "at": "2026-12-20T00:00:00+00:00",
+     "move_pct": -0.096
     },
     "recent": [
      {
@@ -1169,10 +1161,10 @@
     "trades": 18,
     "right": 13,
     "open": null,
-    "price": 3636.73,
+    "price": null,
     "last_forecast": {
-     "at": "2026-12-19T22:00:00+00:00",
-     "move_pct": -0.01
+     "at": "2026-12-20T00:00:00+00:00",
+     "move_pct": -0.016
     },
     "recent": [
      {
