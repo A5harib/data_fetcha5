@@ -1,15 +1,15 @@
 # Paper bots: live comparison
 
-Updated 2026-12-28 07:59 UTC by `.github/workflows/paper-bots.yml`. Fake money only.
+Updated 2026-12-28 18:55 UTC by `.github/workflows/paper-bots.yml`. Fake money only.
 
 | Bot | Started with | Now | Change | Trades |
 |---|---|---|---|---|
 | **Model 5** (slow trend, 7 coins, GitHub Actions) | $100.00 | $100.00 | +0.00 | 0 |
-| Just holding all 7 coins since 2026-12-05 | $100.00 | $105.95 | +5.95 | 0 |
+| Just holding all 7 coins since 2026-12-05 | $100.00 | $106.32 | +6.32 | 0 |
 | Model 1 (60-min snap-back, 7 coins) | $700.00 | $597.48 | -102.52 | 1078, 589 right |
 | Model 2 (self-learning, BTC + gold) | $200.00 | $191.16 | -8.84 | 30, 18 right |
 | Model 3 (weekly trend rotation) | $100.00 | $98.96 | -1.04 | 4 |
-| Model 4 (Kronos 4h forecasts, 7 coins) | $700.00 | $416.28 | -283.72 | 670, 337 right |
+| Model 4 (Kronos 4h forecasts, 7 coins) | $700.00 | $414.90 | -285.10 | 677, 342 right |
 
 Model 5 holds now: all cash (USDT)
 
