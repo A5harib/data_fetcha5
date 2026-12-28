@@ -62,50 +62,44 @@
    "symbol": "BTCUSDT",
    "started": "2026-10-19T16:45:38.478001+00:00",
    "start_cash": 100.0,
-   "cash": 94.9029,
-   "cash_no_fees": 96.8594,
-   "trades": 17,
+   "cash": 92.417,
+   "cash_no_fees": 94.4356,
+   "trades": 18,
    "right": 12,
-   "position": {
-    "side": 1,
-    "entry": 49578.18,
-    "entry_t": 29973540,
-    "level": 0.99,
-    "score": 0.1938
-   },
-   "following": "top 1%",
+   "position": null,
+   "following": "top 0.1%",
    "levels": {
     "top 5%": {
-     "trades_30d": 65,
-     "right_30d": 0.676923076923077,
-     "per_100_30d": 91.21,
+     "trades_30d": 67,
+     "right_30d": 0.6567164179104478,
+     "per_100_30d": 87.98,
      "in_trade": true,
      "live": {
-      "n": 138,
+      "n": 140,
       "right": 89,
-      "growth": 0.8722318804759999
+      "growth": 0.8416977919128463
      }
     },
     "top 1%": {
-     "trades_30d": 21,
-     "right_30d": 0.8095238095238095,
-     "per_100_30d": 101.88,
-     "in_trade": true,
+     "trades_30d": 22,
+     "right_30d": 0.7727272727272727,
+     "per_100_30d": 99.18,
+     "in_trade": false,
      "live": {
-      "n": 49,
+      "n": 50,
       "right": 36,
-      "growth": 1.0094276669381812
+      "growth": 0.9829871909986977
      }
     },
     "top 0.5%": {
-     "trades_30d": 11,
-     "right_30d": 0.8181818181818182,
-     "per_100_30d": 101.58,
-     "in_trade": true,
+     "trades_30d": 12,
+     "right_30d": 0.75,
+     "per_100_30d": 99.07,
+     "in_trade": false,
      "live": {
-      "n": 29,
+      "n": 30,
       "right": 21,
-      "growth": 0.9983936592595059
+      "growth": 0.9740651889163542
      }
     },
     "top 0.1%": {
@@ -120,9 +114,9 @@
      }
     }
    },
-   "hours_learned": 42437,
-   "last_bar": "2026-12-28T00:56:00+00:00",
-   "score": 0.0489,
+   "hours_learned": 42444,
+   "last_bar": "2026-12-28T07:58:00+00:00",
+   "score": 0.1461,
    "recent_trades": [
     {
      "side": -1,
@@ -346,6 +340,19 @@
      "right": true,
      "cash": 94.9029,
      "cash_no_fees": 96.8594
+    },
+    {
+     "side": 1,
+     "entry": 49578.18,
+     "entry_t": 29973540,
+     "level": 0.99,
+     "score": 0.1938,
+     "exit": 48337.54,
+     "exit_t": 29973900,
+     "move_pct": -2.5024,
+     "right": false,
+     "cash": 92.417,
+     "cash_no_fees": 94.4356
     }
    ]
   },
@@ -405,9 +412,9 @@
      }
     }
    },
-   "hours_learned": 32580,
-   "last_bar": "2026-12-28T00:56:00+00:00",
-   "score": 0.0196,
+   "hours_learned": 32587,
+   "last_bar": "2026-12-28T07:58:00+00:00",
+   "score": -0.0681,
    "recent_trades": [
     {
      "side": 1,
@@ -575,8 +582,8 @@
   "cash": 98.9638,
   "holdings": {},
   "fees_paid": 0.0276,
-  "hold_btc": 60.9,
-  "hold_all": 65.54,
+  "hold_btc": 59.37,
+  "hold_all": 64.09,
   "trades": 4,
   "recent_trades": [
    {
@@ -649,43 +656,33 @@
  },
  "model4": {
   "started": "2026-11-02T18:54:03.722173+00:00",
-  "last_bar": "2026-12-28T00:00:00+00:00",
+  "last_bar": "2026-12-28T07:00:00+00:00",
   "start_cash": 700.0,
-  "total": 414.6906,
-  "total_nofee": 496.3443,
-  "trades": 666,
-  "right": 334,
+  "total": 416.2803,
+  "total_nofee": 498.8864,
+  "trades": 670,
+  "right": 337,
   "coins": {
    "BTCUSDT": {
-    "balance": 48.2424,
-    "nofee": 59.5218,
-    "trades": 104,
-    "right": 51,
+    "balance": 48.5774,
+    "nofee": 60.0553,
+    "trades": 105,
+    "right": 52,
     "open": {
      "side": -1,
-     "entry": 49771.79,
-     "opened": "2026-12-27T21:00:00+00:00",
-     "close_at": "2026-12-28T01:00:00+00:00",
-     "forecast": -0.798,
-     "cash_in": 47.73068256844746,
-     "nofee_in": 58.772761096696925
+     "entry": 48441.18,
+     "opened": "2026-12-28T06:00:00+00:00",
+     "close_at": "2026-12-28T10:00:00+00:00",
+     "forecast": -0.581,
+     "cash_in": 48.15827140309601,
+     "nofee_in": 59.41804556464354
     },
-    "price": 49137.47,
+    "price": 47921.69,
     "last_forecast": {
-     "at": "2026-12-28T00:00:00+00:00",
-     "move_pct": -0.045
+     "at": "2026-12-28T07:00:00+00:00",
+     "move_pct": 0.248
     },
     "recent": [
-     {
-      "side": -1,
-      "entry": 49473.55,
-      "opened": "2026-12-25T19:00:00+00:00",
-      "forecast": -1.023,
-      "exit": 49913.79,
-      "closed": "2026-12-25T23:00:00+00:00",
-      "ret_pct": -0.89,
-      "balance": 48.1761
-     },
      {
       "side": -1,
       "entry": 49880.19,
@@ -775,6 +772,16 @@
       "closed": "2026-12-27T21:00:00+00:00",
       "ret_pct": 0.263,
       "balance": 47.7307
+     },
+     {
+      "side": -1,
+      "entry": 49771.79,
+      "opened": "2026-12-27T21:00:00+00:00",
+      "forecast": -0.798,
+      "exit": 49225.33,
+      "closed": "2026-12-28T01:00:00+00:00",
+      "ret_pct": 1.098,
+      "balance": 48.1583
      }
     ]
    },
@@ -784,10 +791,10 @@
     "trades": 111,
     "right": 48,
     "open": null,
-    "price": 1574.84,
+    "price": 1529.63,
     "last_forecast": {
-     "at": "2026-12-28T00:00:00+00:00",
-     "move_pct": -0.46
+     "at": "2026-12-28T07:00:00+00:00",
+     "move_pct": -0.149
     },
     "recent": [
      {
@@ -893,35 +900,25 @@
     ]
    },
    "SOLUSDT": {
-    "balance": 53.3908,
-    "nofee": 68.1534,
-    "trades": 121,
-    "right": 59,
+    "balance": 54.1462,
+    "nofee": 69.2561,
+    "trades": 122,
+    "right": 60,
     "open": {
      "side": -1,
-     "entry": 60.28,
-     "opened": "2026-12-27T22:00:00+00:00",
-     "close_at": "2026-12-28T02:00:00+00:00",
-     "forecast": -0.691,
-     "cash_in": 53.031512773558795,
-     "nofee_in": 67.55941265482268
+     "entry": 59.04,
+     "opened": "2026-12-28T07:00:00+00:00",
+     "close_at": "2026-12-28T11:00:00+00:00",
+     "forecast": -0.537,
+     "cash_in": 53.62789830413659,
+     "nofee_in": 68.45602065289599
     },
-    "price": 59.75,
+    "price": 58.35,
     "last_forecast": {
-     "at": "2026-12-28T00:00:00+00:00",
-     "move_pct": -0.328
+     "at": "2026-12-28T07:00:00+00:00",
+     "move_pct": -0.537
     },
     "recent": [
-     {
-      "side": -1,
-      "entry": 62.26,
-      "opened": "2026-12-25T13:00:00+00:00",
-      "forecast": -1.113,
-      "exit": 61.02,
-      "closed": "2026-12-25T17:00:00+00:00",
-      "ret_pct": 1.992,
-      "balance": 53.1817
-     },
      {
       "side": -1,
       "entry": 60.88,
@@ -1011,39 +1008,31 @@
       "closed": "2026-12-27T21:00:00+00:00",
       "ret_pct": 0.28,
       "balance": 53.0315
+     },
+     {
+      "side": -1,
+      "entry": 60.28,
+      "opened": "2026-12-27T22:00:00+00:00",
+      "forecast": -0.691,
+      "exit": 59.48,
+      "closed": "2026-12-28T02:00:00+00:00",
+      "ret_pct": 1.327,
+      "balance": 53.6279
      }
     ]
    },
    "BNBUSDT": {
-    "balance": 59.1047,
-    "nofee": 71.7657,
-    "trades": 96,
-    "right": 52,
-    "open": {
-     "side": -1,
-     "entry": 468.5,
-     "opened": "2026-12-27T21:00:00+00:00",
-     "close_at": "2026-12-28T01:00:00+00:00",
-     "forecast": -0.514,
-     "cash_in": 58.70926743349196,
-     "nofee_in": 71.14312238984218
-    },
-    "price": 464.4,
+    "balance": 59.0171,
+    "nofee": 71.6594,
+    "trades": 97,
+    "right": 53,
+    "open": null,
+    "price": 453.4,
     "last_forecast": {
-     "at": "2026-12-28T00:00:00+00:00",
-     "move_pct": -0.207
+     "at": "2026-12-28T07:00:00+00:00",
+     "move_pct": 0.352
     },
     "recent": [
-     {
-      "side": -1,
-      "entry": 463.5,
-      "opened": "2026-12-25T03:00:00+00:00",
-      "forecast": -0.711,
-      "exit": 468.0,
-      "closed": "2026-12-25T07:00:00+00:00",
-      "ret_pct": -0.971,
-      "balance": 59.1928
-     },
      {
       "side": -1,
       "entry": 468.0,
@@ -1133,31 +1122,31 @@
       "closed": "2026-12-27T21:00:00+00:00",
       "ret_pct": 0.383,
       "balance": 58.7093
+     },
+     {
+      "side": -1,
+      "entry": 468.5,
+      "opened": "2026-12-27T21:00:00+00:00",
+      "forecast": -0.514,
+      "exit": 465.1,
+      "closed": "2026-12-28T01:00:00+00:00",
+      "ret_pct": 0.726,
+      "balance": 59.0171
      }
     ]
    },
    "XRPUSDT": {
-    "balance": 56.9957,
-    "nofee": 70.6037,
-    "trades": 107,
+    "balance": 56.8089,
+    "nofee": 70.5132,
+    "trades": 108,
     "right": 56,
     "open": null,
-    "price": 0.7882,
+    "price": 0.7672,
     "last_forecast": {
-     "at": "2026-12-28T00:00:00+00:00",
-     "move_pct": -0.028
+     "at": "2026-12-28T07:00:00+00:00",
+     "move_pct": 0.125
     },
     "recent": [
-     {
-      "side": -1,
-      "entry": 0.8178,
-      "opened": "2026-12-25T07:00:00+00:00",
-      "forecast": -1.52,
-      "exit": 0.8252,
-      "closed": "2026-12-25T11:00:00+00:00",
-      "ret_pct": -0.905,
-      "balance": 55.2989
-     },
      {
       "side": -1,
       "entry": 0.8252,
@@ -1247,19 +1236,37 @@
       "closed": "2026-12-27T22:00:00+00:00",
       "ret_pct": 0.931,
       "balance": 56.9957
+     },
+     {
+      "side": 1,
+      "entry": 0.7801,
+      "opened": "2026-12-28T03:00:00+00:00",
+      "forecast": 0.579,
+      "exit": 0.7791,
+      "closed": "2026-12-28T07:00:00+00:00",
+      "ret_pct": -0.128,
+      "balance": 56.8089
      }
     ]
    },
    "DOGEUSDT": {
-    "balance": 58.2442,
-    "nofee": 72.006,
+    "balance": 59.0179,
+    "nofee": 73.1087,
     "trades": 106,
     "right": 54,
-    "open": null,
-    "price": 0.0481,
+    "open": {
+     "side": -1,
+     "entry": 0.04767,
+     "opened": "2026-12-28T06:00:00+00:00",
+     "close_at": "2026-12-28T10:00:00+00:00",
+     "forecast": -0.785,
+     "cash_in": 58.24416665849246,
+     "nofee_in": 72.00604076056659
+    },
+    "price": 0.04694,
     "last_forecast": {
-     "at": "2026-12-28T00:00:00+00:00",
-     "move_pct": 0.216
+     "at": "2026-12-28T07:00:00+00:00",
+     "move_pct": -0.148
     },
     "recent": [
      {
@@ -1370,10 +1377,10 @@
     "trades": 21,
     "right": 14,
     "open": null,
-    "price": 3603.13,
+    "price": 3573.74,
     "last_forecast": {
-     "at": "2026-12-28T00:00:00+00:00",
-     "move_pct": 0.254
+     "at": "2026-12-28T07:00:00+00:00",
+     "move_pct": 0.411
     },
     "recent": [
      {
